@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#171713"><meta name="description" content="A heartfelt invitation to celebrate the wedding of Anjana S K and Vishnu K S, 20 January 2027.">
+  <meta property="og:type" content="website"><meta property="og:title" content="Vishnu & Anjana — Wedding Invitation"><meta property="og:description" content="Together with love. Join us on 20 January 2027."><meta property="og:image" content="assets/dance.jpeg">
+  <title>Vishnu & Anjana — Wedding Invitation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css"><script src="wedding-details.js" defer></script><script src="script.js" defer></script>
+</head>
+<body>
+  <audio id="music" preload="none" loop><source src="assets/music.mp4" type="video/mp4"></audio>
+  <button class="music-toggle" id="musicToggle" aria-label="Play wedding music"><span class="sound-bars"><i></i><i></i><i></i><i></i></span><span class="music-label">Music</span></button>
+  <main>
+    <section class="cover" id="cover" aria-label="Wedding invitation cover">
+      <img class="cover-image" id="heroPhoto" alt="Anjana and Vishnu celebrating together" fetchpriority="high">
+      <div class="cover-shade"></div><div class="cover-frame"></div>
+      <div class="cover-top"><span>WITH THE BLESSINGS OF OUR FAMILIES</span><span class="tiny-flower">✳</span></div>
+      <div class="cover-copy"><p class="eyebrow gold-shine">A CELEBRATION OF LOVE</p><h1><span id="groomName"></span><em>&</em><span id="brideName"></span></h1><div class="cover-rule"><span></span> <b>20 · 01 · 2027</b> <span></span></div><button class="open-invite" id="openInvite"><span>OPEN INVITATION</span><b>↗</b></button></div>
+      <div class="cover-bottom"><span>SCROLL TO DISCOVER</span><span class="scroll-line"></span></div>
+    </section>
+    <section class="intro section-pad reveal" id="invitation">
+      <div class="section-kicker"><span>01</span><i></i><span>THE INVITATION</span></div>
+      <p class="small-caps">TO OUR DEAREST FAMILY & FRIENDS</p>
+      <h2>Two hearts,<br><em>one beautiful</em> beginning.</h2>
+      <p class="invitation-message" id="message"></p>
+      <div class="signature"><span>With love,</span><b><i id="sigGroom"></i> & <i id="sigBride"></i></b></div>
+      <a class="scroll-cue" href="#rings"><span>Continue the story</span><b>↓</b></a>
+    </section>
+    <section class="rings-section" id="rings">
+      <div class="rings-head reveal"><p class="eyebrow">A PROMISE, HELD CLOSE</p><h2>Made for <em>always.</em></h2><p>Two lives, moving gently toward one another.</p></div>
+      <div class="rings-stage" id="ringsStage"><img id="ringsPhoto" alt="The gold wedding rings of Anjana and Vishnu" loading="lazy"></div>
+      <div class="blessings reveal" id="blessings"></div>
+    </section>
+    <section class="date-section section-pad" id="dateSection">
+      <div class="section-kicker"><span>02</span><i></i><span>THE DAY</span></div>
+      <div class="date-intro reveal"><p class="eyebrow">A LITTLE MOMENT OF MAGIC</p><h2>Reveal our <em>day.</em></h2><p>Scratch the golden veil to uncover the date.</p></div>
+      <div class="scratch-card" id="scratchCard">
+        <div class="date-reveal"><span class="small-caps" id="weekday"></span><strong id="dateNumber">20</strong><span class="date-month" id="dateMonth">JANUARY</span><span class="date-year">2027</span><span class="date-time" id="timeText"></span></div>
+        <canvas id="scratchCanvas" aria-label="Scratch here to reveal the wedding date"></canvas>
+        <span class="scratch-hint" id="scratchHint"><b>✧</b> Scratch to reveal <b>✧</b></span>
+      </div>
+      <div class="petals" id="petals" aria-hidden="true"></div>
+      <div class="countdown reveal"><p class="eyebrow">COUNTING DOWN TO FOREVER</p><div class="timer"><div><b id="days">—</b><span>DAYS</span></div><i>:</i><div><b id="hours">—</b><span>HOURS</span></div><i>:</i><div><b id="minutes">—</b><span>MINUTES</span></div><i>:</i><div><b id="seconds">—</b><span>SECONDS</span></div></div></div>
+    </section>
+    <section class="gallery-section section-pad" id="gallery">
+      <div class="gallery-heading reveal"><div class="section-kicker"><span>03</span><i></i><span>OUR STORY</span></div><p class="eyebrow">LITTLE GLIMPSES, A LIFETIME OF LOVE</p><h2>In every <em>moment.</em></h2></div>
+      <div class="photo-grid" id="photoGrid"></div>
+      <p class="gallery-note">A few frames from the beginning of our forever.</p>
+    </section>
+    <section class="venue-section" id="venue">
+      <div class="venue-photo"><img src="assets/walk.jpeg" alt="Anjana and Vishnu walking together" loading="lazy"></div><div class="venue-content reveal"><div class="section-kicker"><span>04</span><i></i><span>JOIN US</span></div><p class="eyebrow">SAVE YOU A PLACE</p><h2>We’ll meet<br><em>where it begins.</em></h2><div class="venue-detail"><span>THE VENUE</span><b id="venueName"></b></div><div class="venue-detail"><span>THE DATE</span><b id="venueDate"></b></div><div class="venue-detail"><span>THE TIME</span><b id="venueTime"></b></div><a class="map-button" id="mapButton" target="_blank" rel="noopener">OPEN MAP <span>↗</span></a></div>
+    </section>
+    <footer class="footer"><span class="footer-flower">✳</span><p>WITH LOVE & BLESSINGS</p><h2><span id="footerGroom"></span> <em>&</em> <span id="footerBride"></span></h2><div class="footer-date">20 · 01 · 2027</div><p class="footer-thanks">Thank you for being part of our story.</p><button id="shareButton" class="share-button">SHARE THIS INVITATION <span>↗</span></button></footer>
+  </main>
+</body></html>
